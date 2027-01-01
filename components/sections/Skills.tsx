@@ -8,8 +8,7 @@ export default function Skills() {
     <section id="skills" className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
       <SectionHeading
         eyebrow="Skills"
-        title="Tools I use to ship."
-        description="From data and model training to APIs, frontends and deployment."
+        title="Skills."
       />
 
       <div className="overflow-hidden rounded-xl border border-white/[0.08]">

@@ -71,8 +71,8 @@ export default function Projects({ projects }: { projects: Project[] }) {
     <section id="projects" className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
       <SectionHeading
         eyebrow="Projects"
-        title="Selected work."
-        description="Production-minded ML and software projects — each with source code on GitHub."
+        title="Projects."
+        description="Code for each project is on GitHub."
       />
 
       <div className="grid gap-5 md:grid-cols-2">
@@ -85,14 +85,14 @@ export default function Projects({ projects }: { projects: Project[] }) {
               <ProjectLinks project={p} />
             </div>
             <h3 className="mt-2 text-xl font-semibold tracking-tight text-foreground">{p.title}</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted-light">{p.description}</p>
+            <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-muted-light">{p.description}</p>
             {p.metrics_summary && (
-              <p className="mt-4 rounded-lg border border-accent/20 bg-accent/[0.06] px-3.5 py-2.5 text-xs leading-relaxed text-violet-100">
+              <p className="mt-4 line-clamp-2 rounded-lg border border-accent/20 bg-accent/[0.06] px-3.5 py-2.5 text-xs leading-relaxed text-violet-100">
                 {p.metrics_summary}
               </p>
             )}
             <div className="mt-auto pt-5">
-              <TechList items={p.tech_stack} />
+              <TechList items={p.tech_stack.slice(0, 6)} />
             </div>
           </article>
         ))}
@@ -129,7 +129,7 @@ export default function Projects({ projects }: { projects: Project[] }) {
                   <h4 className="font-medium leading-snug text-foreground">{p.title}</h4>
                   <ProjectLinks project={p} />
                 </div>
-                <p className="mt-2 line-clamp-4 text-sm leading-relaxed text-muted-light">{p.description}</p>
+                <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted-light">{p.description}</p>
                 <div className="mt-auto pt-4">
                   <TechList items={p.tech_stack.slice(0, 4)} />
                 </div>

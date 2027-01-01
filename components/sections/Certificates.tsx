@@ -27,8 +27,8 @@ export default function Certificates() {
     <section id="certificates" className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
       <SectionHeading
         eyebrow="Certificates"
-        title="The paper trail."
-        description={`${CERTIFICATES.length} certificates from hackathons, symposiums, workshops and courses. Click any one to view it full size.`}
+        title="Certificates."
+        description="Click a certificate to view it full size."
       />
 
       <div className="mb-6 flex flex-wrap gap-1.5" role="tablist" aria-label="Filter certificates">

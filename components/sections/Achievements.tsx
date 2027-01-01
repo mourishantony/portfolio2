@@ -24,7 +24,7 @@ export default function Achievements({ achievements }: { achievements: Achieveme
 
   return (
     <section id="achievements" className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
-      <SectionHeading eyebrow="Achievements" title="Recognition & certifications." />
+      <SectionHeading eyebrow="Achievements" title="Achievements." />
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {achievements.map((a) => {
@@ -37,7 +37,7 @@ export default function Achievements({ achievements }: { achievements: Achieveme
               </div>
               <h3 className="mt-4 font-medium leading-snug text-foreground">{a.title}</h3>
               {a.description && (
-                <p className="mt-2 text-sm leading-relaxed text-muted-light">{a.description}</p>
+                <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-muted-light">{a.description}</p>
               )}
             </div>
           )

@@ -20,8 +20,8 @@ export default function Gallery() {
     <section id="gallery" className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
       <SectionHeading
         eyebrow="Gallery"
-        title="On stage and in the room."
-        description="Hackathon finals, project showcases and the teams I've built with. Click a photo to view it full size."
+        title="Gallery."
+        description="Hackathons and events. Click a photo to view it full size."
       />
 
       {/* First photo is the large feature tile; `wide` photos span two columns */}

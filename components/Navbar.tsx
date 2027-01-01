@@ -111,6 +111,16 @@ export default function Navbar() {
                 </Link>
               </li>
             ))}
+            <li>
+              <a
+                href={LINKS.freelance}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block py-3 text-base text-muted-light hover:text-foreground"
+              >
+                Freelance ↗
+              </a>
+            </li>
           </ul>
           <a
             href={PROFILE.resume}

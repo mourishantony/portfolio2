@@ -9,7 +9,7 @@ const ICONS = [Eye, FlaskConical, Sparkles, Server]
 export default function About() {
   return (
     <section id="about" className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
-      <SectionHeading eyebrow="About" title="Engineer first, model builder second." />
+      <SectionHeading eyebrow="About" title="About me." />
 
       <div className="grid gap-12 lg:grid-cols-[1fr_1.1fr]">
         <div className="space-y-5 text-base leading-relaxed text-muted-light">

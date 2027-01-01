@@ -14,6 +14,9 @@ export default function Footer() {
           © {new Date().getFullYear()} {PROFILE.name}. Built with Next.js & Tailwind CSS.
         </p>
         <div className="flex items-center gap-4">
+          <a href={LINKS.freelance} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
+            Freelance
+          </a>
           <a href={LINKS.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="hover:text-foreground">
             <GithubIcon size={17} />
           </a>

@@ -1,11 +1,12 @@
 // components/sections/Contact.tsx
 // Closing call-to-action with direct contact links
-import { ArrowUpRight, Code2, Mail } from 'lucide-react'
+import { ArrowUpRight, Briefcase, Code2, Mail } from 'lucide-react'
 import { GithubIcon, LinkedinIcon } from '@/components/ui/SocialIcons'
 import { LINKS, PROFILE } from '@/lib/profile'
 
 const CHANNELS = [
   { label: 'Email', value: PROFILE.email, href: LINKS.email, icon: Mail },
+  { label: 'Freelance work', value: 'Services & client projects', href: LINKS.freelance, icon: Briefcase },
   { label: 'LinkedIn', value: 'in/mourishantonyc', href: LINKS.linkedin, icon: LinkedinIcon },
   { label: 'GitHub', value: '@mourishantony', href: LINKS.github, icon: GithubIcon },
   { label: 'LeetCode', value: 'mourish_antony_c', href: LINKS.leetcode, icon: Code2 },
@@ -21,11 +22,10 @@ export default function Contact() {
           <div>
             <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-accent">Contact</p>
             <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-              Let&apos;s build something useful.
+              Get in touch.
             </h2>
             <p className="mt-4 max-w-md text-muted-light">
-              I&apos;m looking for SDE, AI Engineer and ML Engineer opportunities. The fastest way to
-              reach me is email.
+              Looking for SDE, AI and ML internships. Email is the quickest way to reach me.
             </p>
             <a
               href={LINKS.email}

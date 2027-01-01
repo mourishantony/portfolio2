@@ -11,15 +11,15 @@ export const PROFILE = {
   shortName: 'Mourish',
   headline: 'Software Engineer · AI / ML Engineer',
   tagline:
-    'I build end-to-end AI products — from training and evaluating computer vision models to shipping the FastAPI backends and React dashboards that put them in front of users.',
+    'I build computer vision models and the FastAPI backends and React dashboards that run them.',
   location: 'Coimbatore, India',
   email: 'mourishantonyc@gmail.com',
-  availability: 'Open to SDE, AI & ML engineering internships and roles',
+  availability: 'Open to SDE, AI & ML internships',
   highlight: 'Smart India Hackathon 2025 Winner · 5 first-place wins',
   resume: '/Mourish_Antony_C_Resume.pdf',
   summary: [
-    'I am a B.Tech Artificial Intelligence & Data Science student at KGiSL Institute of Technology (CGPA 8.00/10) and a Backend & AI Developer at the IPS Tech Community, where I build REST APIs and the backends for the community’s real-time computer vision projects. I have also interned as a backend developer (FastAPI, PostgreSQL on AWS RDS / Aurora) and in AI engineering roles.',
-    'My team won the Smart India Hackathon 2025 Grand Finale with a hospital contact-tracing system that re-identifies people across CCTV feeds. I care about honest evaluation on held-out data, clear architecture, and systems that are simple to deploy and maintain.',
+    'I’m a B.Tech AI & Data Science student at KGiSL Institute of Technology (CGPA 8.00) and a backend & AI developer at the college’s IPS Tech Community. I’ve also done backend and AI internships.',
+    'My team won Smart India Hackathon 2025 with a hospital contact-tracing system built on CCTV person tracking.',
   ],
 }
 
@@ -28,6 +28,7 @@ export const LINKS = {
   linkedin: 'https://www.linkedin.com/in/mourishantonyc/',
   leetcode: 'https://leetcode.com/u/mourish_antony_c/',
   stackoverflow: 'https://stackoverflow.com/users/29658133',
+  freelance: 'https://freelance-website-nu-inky.vercel.app/',
   email: `mailto:${PROFILE.email}`,
 }
 
@@ -36,19 +37,19 @@ export const GITHUB_USERNAME = 'mourishantony'
 export const FOCUS_AREAS = [
   {
     title: 'Computer Vision',
-    desc: 'Detection, tracking and re-identification with YOLOv8, DeepSORT, OSNet, InsightFace, FaceNet and MediaPipe.',
+    desc: 'Detection, tracking and face recognition with YOLOv8, DeepSORT and InsightFace.',
   },
   {
     title: 'Deep Learning',
-    desc: 'Transfer learning (EfficientNetV2), custom LSTM + MLP fusion models and rigorous cross-domain evaluation.',
+    desc: 'Transfer learning with TensorFlow and PyTorch, tested on held-out data.',
   },
   {
     title: 'Applied AI',
-    desc: 'LLM-assisted review agents, AI-content detection and AI features integrated into real products.',
+    desc: 'Adding LLM features (Gemini, OpenAI) to working apps.',
   },
   {
     title: 'Backend & Full-Stack',
-    desc: 'FastAPI / Flask services, WebSockets, JWT auth, MongoDB & SQL data layers, React dashboards.',
+    desc: 'FastAPI and Flask APIs, MongoDB and SQL, React frontends.',
   },
 ]
 
@@ -96,9 +97,9 @@ export const EXPERIENCE: {
     period: 'Mar 2025 — Present',
     location: 'Coimbatore · On-site',
     points: [
-      'Built REST APIs in Flask and FastAPI with MySQL / MongoDB persistence, serving as the backend for the community’s real-time computer vision projects.',
-      'Built a crowd-detection platform as two services: a Flask web app (Docker on Render) calling a YOLOv8m + YuNet detection API on Hugging Face Spaces, with MongoDB Atlas records, Cloudinary images and an admin analytics dashboard.',
-      'Presented our AI-powered healthcare project at the inauguration of KGiSL’s Centre of Excellence for AI in Healthcare.',
+      'Build Flask and FastAPI backends for the community’s computer vision projects.',
+      'Built a crowd-detection app: Flask on Render plus a YOLOv8 API on Hugging Face Spaces.',
+      'Demoed our AI healthcare project at the opening of KGiSL’s AI in Healthcare centre.',
     ],
   },
   {
@@ -107,9 +108,8 @@ export const EXPERIENCE: {
     period: 'Jun 2026 — Jul 2026',
     location: 'Coimbatore · Hybrid',
     points: [
-      'Developed and deployed PostgreSQL databases on Amazon RDS and Aurora, improving data management for the product.',
-      'Built an ERP project backend with FastAPI, streamlining backend processes and application performance.',
-      'Worked with cross-functional teams to integrate backend services end to end.',
+      'Set up PostgreSQL on Amazon RDS and Aurora.',
+      'Built parts of an ERP backend in FastAPI.',
     ],
   },
   {
@@ -117,14 +117,14 @@ export const EXPERIENCE: {
     org: 'Zapper Edge',
     period: 'May 2026 — Jun 2026',
     location: 'Bengaluru · Remote',
-    points: ['Contributed to AI and full-stack development work on product features.'],
+    points: ['Worked on AI and full-stack product features.'],
   },
   {
     role: 'Artificial Intelligence Engineer Intern',
     org: 'KlyONIX Tech',
     period: 'May 2026 — Jun 2026',
     location: 'Pollachi · Hybrid',
-    points: ['Built on the Frappe framework for AI-enabled business applications.'],
+    points: ['Built business app features on the Frappe framework.'],
   },
   {
     role: 'Community Volunteer',
@@ -145,7 +145,7 @@ export const EDUCATION: {
     school: 'KGiSL Institute of Technology, Coimbatore',
     period: 'Jun 2024 — May 2028 (expected)',
     detail:
-      'CGPA 8.00 / 10 · Coursework: DSA, OOP, DBMS, Operating Systems, Computer Networks, Machine Learning, Deep Learning',
+      'CGPA 8.00 / 10',
   },
   {
     degree: 'Honours Diploma in Full Stack Development (HDFD)',

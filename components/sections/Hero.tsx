@@ -4,7 +4,7 @@
 // connected social nodes, and live stats
 // ─────────────────────────────────────────────────────────────────────────────
 import Image from 'next/image'
-import { ArrowRight, Code2, FileText, Mail, Trophy } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Code2, FileText, Mail, Trophy } from 'lucide-react'
 import { GithubIcon, LinkedinIcon } from '@/components/ui/SocialIcons'
 import { LINKS, PROFILE } from '@/lib/profile'
 import type { GithubStats } from '@/lib/github'
@@ -116,6 +116,14 @@ export default function Hero({ stats }: { stats: GithubStats | null }) {
             >
               <Mail size={16} /> Get in touch
             </a>
+            <a
+              href={LINKS.freelance}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-2 py-3 text-sm font-medium text-accent transition-colors hover:text-foreground"
+            >
+              Freelance work <ArrowUpRight size={16} />
+            </a>
           </div>
 
           {/* Phones: social links (the connected nodes beside the portrait are sm+) */}
@@ -149,11 +157,13 @@ export default function Hero({ stats }: { stats: GithubStats | null }) {
           </div>
 
           <Image
-            src="/portrait-hd.webp"
+            src="/portrait-ai.webp"
             alt={`Portrait of ${PROFILE.name}`}
-            width={900}
-            height={1060}
+            width={1080}
+            height={1272}
             priority
+            // Serve the original file: default q=75 re-encoding causes banding / blockiness on the face
+            unoptimized
             sizes="(min-width: 1024px) 540px, 90vw"
             className="relative z-10 h-full w-auto max-w-full object-contain object-bottom [mask-image:linear-gradient(to_bottom,black_85%,transparent)]"
           />

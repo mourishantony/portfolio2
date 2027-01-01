@@ -9,7 +9,7 @@ export default function Experience() {
 
   return (
     <section id="experience" className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
-      <SectionHeading eyebrow="Experience" title="Where I've worked and studied." />
+      <SectionHeading eyebrow="Experience" title="Experience & education." />
 
       <div className="grid gap-12 lg:grid-cols-[1.6fr_1fr]">
         <ol className="relative space-y-10 border-l border-white/10 pl-8">
