@@ -8,6 +8,7 @@ import { serverClient } from '@/lib/supabase'
 import type { Project, Achievement } from '@/lib/types'
 import { MOCK_PROJECTS, MOCK_ACHIEVEMENTS } from '@/lib/mock-data'
 import { getGithubStats } from '@/lib/github'
+import { fixAchievement, fixProject } from '@/lib/content-fixes'
 import Hero from '@/components/sections/Hero'
 import About from '@/components/sections/About'
 import Experience from '@/components/sections/Experience'
@@ -40,7 +41,7 @@ async function getProjects(): Promise<Project[]> {
       console.warn('[getProjects] Supabase notice (using fallback data):', error.message)
       return MOCK_PROJECTS
     }
-    return (data as Project[]) ?? []
+    return ((data as Project[]) ?? []).map(fixProject)
   } catch {
     console.warn('[getProjects] Supabase fetch failed, using fallback data.')
     return MOCK_PROJECTS
@@ -63,7 +64,7 @@ async function getAchievements(): Promise<Achievement[]> {
       console.warn('[getAchievements] Supabase notice (using fallback data):', error.message)
       return MOCK_ACHIEVEMENTS
     }
-    return (data as Achievement[]) ?? []
+    return ((data as Achievement[]) ?? []).map(fixAchievement)
   } catch {
     console.warn('[getAchievements] Supabase fetch failed, using fallback data.')
     return MOCK_ACHIEVEMENTS

@@ -4,10 +4,11 @@
 // Featured projects (large cards) + filterable grid of the rest
 // ─────────────────────────────────────────────────────────────────────────────
 import { useState } from 'react'
+import Image from 'next/image'
 import { ArrowUpRight, ExternalLink } from 'lucide-react'
 import SectionHeading from '@/components/ui/SectionHeading'
 import { GithubIcon } from '@/components/ui/SocialIcons'
-import { LINKS } from '@/lib/profile'
+import { CLIENT_PROJECT, LINKS } from '@/lib/profile'
 import type { Project, ProjectCategory } from '@/lib/types'
 
 const CATEGORY_LABEL: Record<ProjectCategory, string> = {
@@ -59,6 +60,42 @@ function TechList({ items }: { items: string[] }) {
   )
 }
 
+function ClientProjectCard() {
+  const c = CLIENT_PROJECT
+  return (
+    <article className="glass-card grid overflow-hidden rounded-2xl md:col-span-2 md:grid-cols-2">
+      <div className="relative aspect-[16/10] bg-white/[0.03] md:aspect-auto md:min-h-[300px]">
+        <Image
+          src={c.image}
+          alt={`${c.title} website homepage`}
+          fill
+          sizes="(min-width: 768px) 540px, 100vw"
+          className="object-cover object-top"
+        />
+      </div>
+      <div className="flex flex-col p-6 sm:p-7">
+        <p className="font-mono text-xs uppercase tracking-wider text-accent">{c.label}</p>
+        <h3 className="mt-2 text-xl font-semibold tracking-tight text-foreground">{c.title}</h3>
+        <p className="mt-3 text-sm leading-relaxed text-muted-light">{c.description}</p>
+        <p className="mt-4 rounded-lg border border-accent/20 bg-accent/[0.06] px-3.5 py-2.5 text-xs leading-relaxed text-violet-100">
+          {c.highlight}
+        </p>
+        <div className="mt-5">
+          <TechList items={c.tech} />
+        </div>
+        <a
+          href={c.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-medium text-accent transition-colors hover:text-foreground"
+        >
+          Visit {c.domain} <ArrowUpRight size={15} />
+        </a>
+      </div>
+    </article>
+  )
+}
+
 export default function Projects({ projects }: { projects: Project[] }) {
   const featured = projects.filter((p) => p.featured)
   const rest = projects.filter((p) => !p.featured)
@@ -72,10 +109,11 @@ export default function Projects({ projects }: { projects: Project[] }) {
       <SectionHeading
         eyebrow="Projects"
         title="Projects."
-        description="Code for each project is on GitHub."
+        description="Client work, hackathon builds and side projects."
       />
 
       <div className="grid gap-5 md:grid-cols-2">
+        <ClientProjectCard />
         {featured.map((p) => (
           <article key={p.id} className="glass-card flex flex-col rounded-2xl p-6 sm:p-7">
             <div className="flex items-start justify-between gap-4">

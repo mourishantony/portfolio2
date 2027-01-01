@@ -25,14 +25,16 @@ export default function Experience() {
                 <p className="font-mono text-xs text-muted">{job.period}</p>
               </div>
               {job.location && <p className="mt-1 text-sm text-muted">{job.location}</p>}
-              <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted-light">
-                {job.points.map((pt) => (
-                  <li key={pt} className="flex gap-3">
-                    <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-muted" />
-                    {pt}
-                  </li>
-                ))}
-              </ul>
+              {job.points.length > 0 && (
+                <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted-light">
+                  {job.points.map((pt) => (
+                    <li key={pt} className="flex gap-3">
+                      <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-muted" />
+                      {pt}
+                    </li>
+                  ))}
+                </ul>
+              )}
             </li>
           ))}
           {EXPERIENCE.length === 0 && (

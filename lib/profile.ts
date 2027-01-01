@@ -32,6 +32,19 @@ export const LINKS = {
   email: `mailto:${PROFILE.email}`,
 }
 
+// Freelance client work — shown first under Projects
+export const CLIENT_PROJECT = {
+  title: 'GK Tours & Travels',
+  label: 'Freelance client · Live',
+  description:
+    'A live cab-booking website for a travel company in Coimbatore. The owner edits fares and manages bookings from an admin panel.',
+  highlight: '107 tour routes · Hosted on Oracle Cloud behind Cloudflare, with nightly backups',
+  tech: ['Next.js', 'TypeScript', 'SQLite', 'Tailwind CSS', 'Oracle Cloud', 'Cloudflare'],
+  url: 'https://gktourandtravels.com/',
+  domain: 'gktourandtravels.com',
+  image: '/projects/gk-tours-home.webp',
+}
+
 export const GITHUB_USERNAME = 'mourishantony'
 
 export const FOCUS_AREAS = [
@@ -117,14 +130,17 @@ export const EXPERIENCE: {
     org: 'Zapper Edge',
     period: 'May 2026 — Jun 2026',
     location: 'Bengaluru · Remote',
-    points: ['Worked on AI and full-stack product features.'],
+    points: [],
   },
   {
     role: 'Artificial Intelligence Engineer Intern',
     org: 'KlyONIX Tech',
     period: 'May 2026 — Jun 2026',
     location: 'Pollachi · Hybrid',
-    points: ['Built business app features on the Frappe framework.'],
+    points: [
+      'Built a live speech-to-text service with FastAPI, Celery and Redis: a GPU worker transcribes queued audio with Whisper large-v3 and skips silence before using the GPU.',
+      'Built a GPT-4o chat assistant in Frappe that answers from live library records and saves each user’s history.',
+    ],
   },
   {
     role: 'Community Volunteer',
